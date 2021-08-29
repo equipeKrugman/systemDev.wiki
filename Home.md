@@ -13,3 +13,6 @@
 7 - Para medir a qualidade do produto, avaliaremos toda a sua construção até o projeto final. Os testes serão baseados em: caixa branca, caixa preta, condicionais e de ciclos;
 
 8 - Através da lógica de negócios, a renda variável pode ser considerada um fator de risco pelo fato de haver oscilações na remuneração do usuário. Desta maneira a análise feita pelo software requisitaria a renda do último semestre e calcularia sua média.
+
+Gerenciamento do Projeto:
+https://drive.google.com/file/d/1QOuYsmcga8DLSEOg8xjk6tlkc1bs8vA4/view?usp=sharing
