@@ -17,4 +17,5 @@
 Gerenciamento do Projeto:
 https://drive.google.com/file/d/1QOuYsmcga8DLSEOg8xjk6tlkc1bs8vA4/view?usp=sharing
 
-![](https://prnt.sc/1sq02h2)
+Diagrama do Projeto:
+https://drive.google.com/file/d/1QJZFJPUHKlBciszQeUN3YNo1iN4zJjX8/view?usp=sharing
