@@ -18,4 +18,4 @@ Gerenciamento do Projeto:
 https://drive.google.com/file/d/1QOuYsmcga8DLSEOg8xjk6tlkc1bs8vA4/view?usp=sharing
 
 Diagrama do Projeto:
-https://drive.google.com/file/d/1QJZFJPUHKlBciszQeUN3YNo1iN4zJjX8/view?usp=sharing
+https://drive.google.com/file/d/1ee5nG5WeWg61LNHj-VmXtU4EgVAcPcLr/view?usp=sharing
