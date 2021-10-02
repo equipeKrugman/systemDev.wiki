@@ -19,3 +19,9 @@ https://drive.google.com/file/d/1QOuYsmcga8DLSEOg8xjk6tlkc1bs8vA4/view?usp=shari
 
 Diagrama do Projeto:
 https://drive.google.com/file/d/1ee5nG5WeWg61LNHj-VmXtU4EgVAcPcLr/view?usp=sharing
+
+Diagrama de caso de Uso:
+https://drive.google.com/file/d/1lc4S2IDCoW27oXl3TfBJElYL9W0CVsSg/view?usp=sharing
+
+Especificação de caso de Uso:
+https://drive.google.com/file/d/1PQyxnWOysJc_Fgn0vjtwvWuD2GvwENRP/view?usp=sharing
