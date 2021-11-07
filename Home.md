@@ -25,3 +25,6 @@ https://drive.google.com/file/d/1lc4S2IDCoW27oXl3TfBJElYL9W0CVsSg/view?usp=shari
 
 Especificação de caso de Uso:
 https://drive.google.com/file/d/1PQyxnWOysJc_Fgn0vjtwvWuD2GvwENRP/view?usp=sharing
+
+Diagrama de Sequência:
+https://drive.google.com/file/d/1QmilV28zZ21a7IppLWa3I2d0i_cdKzA7/view?usp=sharing
