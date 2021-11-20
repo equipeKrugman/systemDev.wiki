@@ -28,3 +28,6 @@ https://drive.google.com/file/d/1PQyxnWOysJc_Fgn0vjtwvWuD2GvwENRP/view?usp=shari
 
 Diagrama de Sequência:
 https://drive.google.com/file/d/1QmilV28zZ21a7IppLWa3I2d0i_cdKzA7/view?usp=sharing
+
+Diagrama de Classe de Projeto:
+https://drive.google.com/file/d/16cD95tz5OJLGrKIIUbuZeVEj9ga3V0yR/view?usp=sharing
